@@ -1,6 +1,6 @@
 # Terms and Conditions
 
-_Last updated: November 21, 2026_
+_Last updated: December 11, 2026_
 
 These Terms and Conditions ("Terms") govern your use of **Reps** (store name on the App Store: "Kegel Exercises for Men: Reps"; on Google Play: "Kegel Workout for Men: Reps"; the "Application"), on iPhone and on Android, provided by NEXTLINE YAZILIM LİMİTED ŞİRKETİ ("Service Provider", "we", or "us"). By downloading, installing, or using the Application you agree to these Terms. If you do not agree, do not use the Application.
 
@@ -52,7 +52,7 @@ The following terms apply:
 
 - **Price.** The current price in your local currency is shown on the plan cards and under the purchase button before you buy, and on the store listing. Prices may vary by country and may include taxes.
 - **Payment.** Payment is charged to your store account (Apple ID or Google account) when you confirm the purchase, or, with a free trial, when the trial ends. Apple or Google processes all payments; we never receive your payment-card details.
-- **Free trial.** A free trial converts automatically into a paid yearly subscription at the end of the trial unless you cancel at least 24 hours before it ends. If you allow notifications, the Application tries to remind you two days before the trial ends (and shows a banner in the Application otherwise); this reminder is a courtesy and does not change your responsibility to cancel in time.
+- **Free trial.** A free trial converts automatically into a paid yearly subscription at the end of the trial unless you cancel at least 24 hours before it ends. If you allow notifications, the Application tries to remind you two days before the trial ends, or three days before if you pick that during setup (and shows a banner in the Application otherwise); this reminder is a courtesy and does not change your responsibility to cancel in time.
 - **Auto-renewal.** The yearly subscription renews automatically for another year at the then-current price unless auto-renew is turned off at least 24 hours before the end of the current period. On iPhone, your Apple ID is charged for renewal within 24 hours before the end of the current period; on Android, Google Play charges on the renewal date.
 - **Cancellation.** You can cancel at any time, including during the free trial, on iPhone in **iOS Settings › [your name] › Subscriptions**, on Android in **Google Play › Profile › Payments & subscriptions › Subscriptions**, or from **Reps › Settings › Plan & subscription › Manage subscription**. Cancelling stops future renewals; you keep Reps Plus until the end of the period you already paid for (or the end of the trial).
 - **Switching to Lifetime.** Buying Lifetime does **not** cancel an active yearly subscription automatically. If you switch, cancel the yearly subscription yourself so you are not charged again; the Application reminds you to do this.

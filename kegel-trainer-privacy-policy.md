@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: November 21, 2026_
+_Last updated: December 11, 2026_
 
 Thank you for using **Reps** (store name on the App Store: "Kegel Exercises for Men: Reps"; on Google Play: "Kegel Workout for Men: Reps"; the "Application"). It covers both the iPhone version (App Store) and the Android version (Google Play). This Privacy Policy explains how NEXTLINE YAZILIM LİMİTED ŞİRKETİ ("Service Provider", "we", or "us") handles information when you use the Application.
 
@@ -12,11 +12,11 @@ The Application is a guided pelvic-floor (kegel) training program for men: a 12-
 
 Everything you enter or create while training is saved only in the Application's local storage on your device. We never receive, see, or store any of it. This includes:
 
-- **Your focus and setup answers**: the primary goal you pick, your experience level, your answer to the "Before you start" safety question, your training pace, and the daily moments you anchor your sessions to.
+- **Your focus and setup answers**: the primary goal you pick, your experience level, your answer to the "Before you start" safety question, your training pace, what you say could get in the way of training, and the daily moments you anchor your sessions to.
 - **Training log**: each completed session (date and time, plan week and day, position, exercise counts, duration, the cue pack used, and whether the screen was locked).
 - **Hold tests**: your self-timed hold results, the date of each test, and your weekly check-in answers (for example, how easy the muscle was to find and how the sessions felt).
 - **Plan and streak**: your plan progress, streak, checkpoints, and graduation status.
-- **Reminders and settings**: reminder times, the reminder text and emoji you choose, cue and sound settings, appearance, the app lock (Face ID on iPhone, fingerprint or face unlock on Android) and app-switcher cover settings, and your privacy choices.
+- **Reminders and settings**: reminder times, the reminder text and emoji you choose, the day you pick for the free-trial reminder, cue and sound settings, appearance, the app lock (Face ID on iPhone, fingerprint or face unlock on Android) and app-switcher cover settings, and your privacy choices.
 
 This information lives only in the Application's on-device storage. Deleting the Application deletes it. If you use iCloud Backup or back up your iPhone to a computer, this local data may be included in that device backup according to your Apple settings; on Android, it may be included in your device's Google backup according to your Google settings. That backup is managed by Apple or Google, not by us, and is not a sync to our servers. Restoring a purchase brings back your subscription, not your training log.
 
@@ -27,7 +27,7 @@ The Application uses Google Analytics for Firebase to understand, in aggregate, 
 - **Default:** the switch starts **off** if your device's region is set to a country in the European Economic Area, the United Kingdom, or Switzerland (or if the region cannot be determined), and **on** elsewhere. You can turn it on or off at any time.
 - Turning it off stops collection and resets the analytics identifier on your device. If you chose "Not now" in an earlier version of the Application that asked, it stays off.
 
-While it is on, the Application sends anonymous product events such as: which onboarding step was viewed, that a session started, was paused, or was completed, which cue pack was used, that a hold test was completed (not its result), which paywall was shown, the plan type selected (yearly or lifetime), whether a purchase or restore succeeded, whether you allowed reminders, and which Learn or how-to topic was opened. A plan status (free, trial, or Reps Plus) may be attached as a user property.
+While it is on, the Application sends anonymous product events such as: which onboarding step was viewed or completed (never the answer you gave), that a session started, was paused, or was completed, which cue pack was used, that a hold test was completed (not its result), which paywall was shown, the plan type selected (yearly or lifetime), whether a purchase or restore succeeded, whether you allowed reminders, and which Learn or how-to topic was opened. A plan status (free, trial, or Reps Plus) may be attached as a user property.
 
 The Application uses a strict allowlist so that the following can **never** be sent to analytics: your primary goal, your safety-question answer, your hold times or test tiers, your check-in answers, your training log, or your reminder text.
 
@@ -54,7 +54,7 @@ If you contact us by email, we receive your email address and whatever you write
 
 ## 2. Device Features and Permissions
 
-- **Notifications**: reminders are **local notifications** scheduled on your device by iOS or Android. They are not push notifications and involve no server. The Application asks for notification permission only after you agree in a short reminder screen (shown once), after a purchase, or when you turn on reminders in Settings. Reminders show only "Reps" above the text you chose, and the free-trial reminder (sent two days before a trial ends) uses neutral wording.
+- **Notifications**: reminders are **local notifications** scheduled on your device by iOS or Android. They are not push notifications and involve no server. The Application asks for notification permission only after you agree in a short reminder screen (shown once), after a purchase, or when you turn on reminders in Settings. Reminders show only "Reps" above the text you chose, and the free-trial reminder (sent two days before a trial ends, or three days before if you pick that during setup) uses neutral wording.
 - **App lock (optional)**: if you turn on the lock (Face ID or passcode on iPhone; fingerprint, face unlock or screen lock on Android), your phone's operating system performs the check. Your biometric data is handled entirely by the operating system and is never accessible to the Application or to us.
 - **App-switcher cover (on by default; you can turn it off)**: hides the Application's screen in the app switcher (on Android, the recent-apps screen; on some Android versions it also blocks screenshots and screen recording while on). It runs on your device only.
 - **Audio and vibration cues**: session cues are generated and played on your device, including while the screen is locked. Nothing is recorded; the Application does not use the microphone.

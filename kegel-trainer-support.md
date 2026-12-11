@@ -70,7 +70,7 @@ Free: onboarding, your first guided session, your day-1 hold test, the full plan
 
 ### Will I be reminded before my free trial ends?
 
-Yes. If notifications are on, Reps reminds you 2 days before your trial ends; if they're off, a banner on Today shows the end date. You can cancel any time during the trial.
+Yes. If notifications are on, Reps reminds you 2 days before your trial ends (or 3 days before, if you pick that during setup); if they're off, a banner on Today shows the end date. You can cancel any time during the trial.
 
 ### How do I cancel my subscription?
 
